@@ -28,7 +28,7 @@ function App() {
   });
 
   const [sideBar, setSideBar] = useState(true);
-  const [menuOpen, setMenuOpen] = useState(true)
+  const [menuOpen, setMenuOpen] = useState(false)
 
  const mobileSidebarController = () => {
     setMenuOpen(prev => !prev);
