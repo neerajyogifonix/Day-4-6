@@ -6,7 +6,7 @@ import Sidebar from "./Components/Sidebar";
 import Dashboard from "./Components/Dashboard";
 import Tasks from "./Components/Tasks";
 import Footer from "./Components/Footer";
-import Lists from "./Components/lists";
+import Lists from "./Components/Lists";
 import DashboardChart from "./Components/DashBoardChart";
 import MobileSidebar from "./Components/MobileSidebar";
 
