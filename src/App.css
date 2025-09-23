@@ -1,0 +1,27 @@
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;       /* white track */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d4;       /* light gray thumb */
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;       /* slightly darker on hover */
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d4d4d4 #ffffff; /* thumb + track */
+  user-select: none;
+}
