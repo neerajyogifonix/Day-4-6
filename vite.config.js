@@ -7,3 +7,9 @@ export default defineConfig({
   base : "/Day-4-6"
 })
 
+// cd path/to/your/repo
+// git config user.name ""
+// git config user.email ""
+
+
+
