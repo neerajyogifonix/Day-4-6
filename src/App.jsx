@@ -68,7 +68,7 @@ function App() {
   };
 
   return (
-    <div className="h-screen w-[100vw] grid grid-cols-[auto_1fr] overflow-hidden">
+    <div className="h-screen w-screen md:grid grid-cols-[auto_1fr] overflow-hidden">
       {/* Sidebar */}
       <div
         className="hidden md:block relative h-full bg-gradient-to-r from-[#fdf6e3]/50 via-[#eaeaff]/50 to-[#f7ecff]/50 border-r-2 border-purple-200 transition-all duration-300 ease-in-out"

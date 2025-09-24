@@ -5,8 +5,8 @@ function Home() {
     <div id="home" className="w-full min-h-screen flex flex-col items-center justify-start px-4 md:px-0">
       {/* Homepage Image */}
       <img
-        className="mx-auto mt-8 w-64 md:w-80 md:w-96 lg:w-[400px] h-auto"
-        src="Homepage Image.gif"
+        className="mx-auto mt-8 w-64  md:w-96 lg:w-[400px] h-auto"
+        src="Homepage.gif"
         alt="Homepage"
       />
 

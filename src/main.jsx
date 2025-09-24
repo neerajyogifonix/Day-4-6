@@ -9,3 +9,7 @@ createRoot(document.getElementById('root')).render(
     <App />
   </StrictMode>,
 )
+
+// git config --global user.name "neeraj yogi fonix"
+// git config --global user.email "neeraj.yogi@Fonixtech.io"
+
